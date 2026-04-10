@@ -1,0 +1,27 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.sw?
+
+# Logs
+*.log
+
+# Media / large files (repo-specific)
+*.mp4
+*.mov
+*.avi
+
+# Submodule directories (tracked as git submodules, not regular files)
+# frontend/ and backend/ are managed as submodules
+
+# Claude / AI tooling
+.claude/
+.agents/
+.superpowers/
+.windsurf/
+skills/
+skills-lock.json
