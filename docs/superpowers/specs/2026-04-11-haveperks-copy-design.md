@@ -9,8 +9,7 @@
 
 ## 1. Header (`Header.tsx`)
 
-**Announcement banner:**
-> "Earn your first perk today. Browse live campaigns →"
+**Announcement banner:** Remove entirely — the `header-banner-wrapper` div and its `<a>` tag are deleted.
 
 **Slide menu nav links:**
 > Home · How It Works · Browse Campaigns · For Owners · Sign In
